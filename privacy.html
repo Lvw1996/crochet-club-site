@@ -16,7 +16,7 @@
 
 <main class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 11 September 2026</p>
+<p class="updated">Last updated: 27 December 2026</p>
 
 <p>This policy covers the Crochet Club iPhone app.</p>
 
@@ -62,8 +62,13 @@ Google's API. The server holds the API key; the app never does.</p>
 <h3>1. Saving a pattern from a link</h3>
 <p>When you share or paste a web link, <strong>the link itself</strong> is sent to our
 server. The server fetches that page and passes its text to Gemini to pull out the
-pattern. You get back cleaned-up pattern text. The page is fetched by our server, so
+pattern. You get back cleaned-up pattern text. The page is normally fetched by our server, so
 the website sees our server's request rather than your device.</p>
+<p>Some websites don't open for our server. When that happens, the app opens the page on your
+iPhone instead, the way Safari would, and sends that page to our server to be read. The
+website then sees an ordinary visit from your device. If you share a page to the app from
+Safari, the app can use the page as you were seeing it in the same way. The page is used for
+that one request and then discarded.</p>
 
 <h3>2. Scanning a pattern with the camera</h3>
 <p>If you photograph a printed or on-screen pattern, <strong>that image</strong> is
@@ -85,6 +90,9 @@ identifies you, because the app never asks you for any of it.</p>
 <p>Google processes the content of those requests in order to answer them, under the
 <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. Our server sends
 Google the pattern content and nothing about who you are.</p>
+<p>To stop the service being misused, our server counts how many requests come from each IP
+address in a day. Addresses are scrambled before they are counted, the count is held in memory
+only, and it is gone the next day.</p>
 <p>Our hosting provider, Railway, keeps ordinary network logs (such as IP addresses and
 timestamps) for operating and securing the service, in the same way any web host does.</p>
 
